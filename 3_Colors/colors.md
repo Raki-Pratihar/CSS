@@ -150,3 +150,42 @@ color: hsla(hue, saturation, lightness, alpha);
 
 background-color: hsla(0, 100%, 50%, 0.5); 
 ```
+
+## `6` **Hue Tint Shade Tone**
+
+## 1️⃣ Hue
+Hue refers to the actual color or color family, such as red, green, blue, yellow, etc.It represents the position of a color on the color wheel and is measured in degrees from 0° to 360°.
+* `0°` – Red
+* `60°`– Yellow
+* `120°` – Green
+* `180°` – Cyan
+* `240°`– Blue
+* `300°`– Magenta
+
+## 2️⃣ Tint
+Tint is created by adding white to a base color. It makes the original color lighter.
+* Red + White = Pink
+* Blue + White = Light Blue
+* Green + White = Light Green
+
+
+## 3️⃣ Shade
+Shade is created by adding black to a base color. It makes the original color darker.
+* Red + Black = Dark Red
+* Blue + Black = Navy Blue
+* Green + Black = Dark Green
+
+## 4️⃣ Tone
+Tone is created by adding gray to a base color. It reduces the intensity or saturation of the original color.
+* Red + Gray = Muted Red
+* Blue + Gray = Muted Blue
+* Green + Gray = Muted Green
+
+| Concept | How it is created | Result |
+|---|---|---|
+| Hue | Original color | Pure color |
+| Tint | Color + White | Lighter color |
+| Shade | Color + Black | Darker color |
+| Tone | Color + Gray | Muted color |
+
+<!-- 11-12 2026 --->
