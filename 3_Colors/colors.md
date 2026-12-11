@@ -188,4 +188,4 @@ Tone is created by adding gray to a base color. It reduces the intensity or satu
 | Shade | Color + Black | Darker color |
 | Tone | Color + Gray | Muted color |
 
-<!-- 11-12 2026 --->
+<!-- 11-12-1026 -->
